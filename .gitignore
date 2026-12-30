@@ -1,0 +1,27 @@
+# Dependencies and generated build output
+**/node_modules/
+**/dist/
+**/coverage/
+
+# Local environment files; keep documented examples
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local database files and SQLite sidecars
+/backend/data/
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# Tool caches and test artifacts
+**/.vite/
+**/.cache/
+**/playwright-report/
+**/test-results/
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
