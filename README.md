@@ -4,6 +4,10 @@ Prototype game time-management dengan frontend Svelte dan backend Bun + Hono + S
 
 Pemain mendapat XP saat melayani pesanan dengan benar: Santri +10, Ustadz +20, dan Kyai +30; pelayanan cepat memberi bonus +5 XP. Salah melayani mengurangi XP masing-masing 3/5/8, sedangkan pelanggan yang pergi mengurangi 2/4/6 XP. XP total disimpan per pemain dan tidak bisa kurang dari nol. Aplikasi induk ePesantren belum terhubung; form profil saat ini hanya untuk demo lokal.
 
+## Screenshot
+
+![Tampilan gameplay Piket Dapur Ramadhan](assets/screenshots/gameplay.png)
+
 ## Menjalankan aplikasi
 
 Gunakan Bun 1.2 atau lebih baru. Jalankan backend dan frontend di terminal terpisah:
