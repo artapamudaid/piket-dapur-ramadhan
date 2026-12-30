@@ -3,7 +3,7 @@
 ## 1. Informasi Dasar
 - **Judul Game:** Piket Dapur Ramadhan
 - **Genre:** Time Management / Arcade Action (Inspirasi: *Pizza Frenzy* & *Overcooked*)
-- **Frontend:** Svelte dengan JavaScript (web app responsif)
+- **Frontend:** Svelte dengan JavaScript untuk UI dan Phaser untuk arena game (web app responsif)
 - **Backend:** Bun dengan Hono (REST API)
 - **Database:** SQLite
 - **Target Platform:** Web Browser (Desktop & Mobile)
@@ -50,7 +50,7 @@ const gameState = {
 ```
 
 ## 6. Arsitektur Aplikasi
-- Frontend Svelte menangani menu, tampilan dapur, kontrol pemain, timer, dan toko upgrade.
+- Svelte menangani menu, HUD, profil, hasil ronde, dan leaderboard; Phaser menangani render arena, karakter, animasi permainan, dan input klik/tap.
 - Backend Bun + Hono menyediakan REST API untuk menyimpan dan mengambil progres permainan.
 - SQLite menyimpan progres pemain, koin, hari, dan level upgrade agar data tetap tersedia setelah halaman dimuat ulang.
 - Logika permainan utama untuk prototipe berjalan di frontend; backend digunakan untuk persistensi progres. Rancang API agar dapat dikembangkan untuk multiplayer di tahap berikutnya.
@@ -79,7 +79,7 @@ const gameState = {
 Salin prompt di bawah ini ke AI Coding Agent (Cursor, Windsurf, GitHub Copilot, atau ChatGPT/Gemini) saat ingin mengeksekusi kode:
 
 > **Prompt Command:**
-> "Bertindaklah sebagai Senior Full-Stack JavaScript Developer. Berdasarkan spesifikasi GDD 'Piket Dapur Ramadhan' di atas, bangun aplikasi game web menggunakan Svelte dengan JavaScript untuk frontend, Bun sebagai runtime backend, Hono untuk REST API, dan SQLite untuk database. Jangan gunakan Phaser; buat tampilan dan area permainan menggunakan elemen Svelte/HTML/CSS tanpa aset eksternal.
+> "Bertindaklah sebagai Senior Full-Stack JavaScript Developer. Berdasarkan spesifikasi GDD 'Piket Dapur Ramadhan' di atas, bangun aplikasi game web menggunakan Svelte dengan JavaScript untuk UI dan Phaser untuk arena gameplay, Bun sebagai runtime backend, Hono untuk REST API, dan SQLite untuk database. Gunakan Svelte untuk menu, HUD, profil, hasil, dan leaderboard; gunakan Phaser Scene untuk render dapur, karakter, interaksi, dan animasi game.
 >
 > Implementasikan fitur secara modular sebagai komponen dan halaman Svelte:
 > 1. Halaman menu utama dengan tombol Mulai Piket.

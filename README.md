@@ -1,6 +1,6 @@
 # Piket Dapur Ramadhan MVP
 
-Prototype game time-management dengan frontend Svelte dan backend Bun + Hono + SQLite. Setiap ronde berlangsung 60 detik; skor dihitung selama waktu tersebut. Ada tiga jalur antrean tanpa batas kapasitas; pelanggan masuk ke jalur acak, sementara jenis tamunya dipilih dengan bobot Santri/Ustadz/Kyai 70%/22%/8%. Kedatangan rata-rata setiap 3,5 detik. Setiap 8 detik, bar kesabaran pelanggan turun lebih cepat, dari laju 1,0× hingga maksimum 1,7×.
+Prototype game time-management dengan frontend Svelte + Phaser dan backend Bun + Hono + SQLite. Phaser menangani render arena, gerak karakter, dan interaksi klik; Svelte menangani HUD, profil, hasil, dan leaderboard. Setiap ronde berlangsung 60 detik; skor dihitung selama waktu tersebut. Ada tiga jalur antrean tanpa batas kapasitas; pelanggan masuk ke jalur acak, sementara jenis tamunya dipilih dengan bobot Santri/Ustadz/Kyai 70%/22%/8%. Kedatangan rata-rata setiap 3,5 detik. Setiap 8 detik, bar kesabaran pelanggan turun lebih cepat, dari laju 1,0× hingga maksimum 1,7×.
 
 Pemain mendapat XP saat melayani pesanan dengan benar: Santri +10, Ustadz +20, dan Kyai +30; pelayanan cepat memberi bonus +5 XP. Salah melayani mengurangi XP masing-masing 3/5/8, sedangkan pelanggan yang pergi mengurangi 2/4/6 XP. XP total disimpan per pemain dan tidak bisa kurang dari nol. Aplikasi induk ePesantren belum terhubung; form profil saat ini hanya untuk demo lokal.
 
